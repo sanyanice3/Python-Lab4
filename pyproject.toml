@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "algopack"
+version = "1.0.0"
+description = "Лабораторная работа 4: алгоритмический мини-пакет"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+algopack-benchmark = "algopack.benchmark:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
