@@ -1,39 +1,39 @@
 # Результаты benchmark
 
-Python 3.12.3, Linux; повторов: 5; seed: 42; медиана, секунды.
+Python 3.15.2, Darwin; повторов: 5; seed: 42; медиана, секунды.
 
 | Алгоритм | Набор | n | Время, с | Рост к предыдущему n |
 |---|---|---:|---:|---:|
-| insertion_sort | few_unique | 100 | 0.000071 | — |
-| insertion_sort | few_unique | 1000 | 0.008640 | ×121.7 |
-| insertion_sort | few_unique | 10000 | 1.242545 | ×143.8 |
+| insertion_sort | few_unique | 100 | 0.000073 | — |
+| insertion_sort | few_unique | 1000 | 0.006426 | ×88.0 |
+| insertion_sort | few_unique | 10000 | 0.832733 | ×129.6 |
 | insertion_sort | nearly_sorted | 100 | 0.000007 | — |
-| insertion_sort | nearly_sorted | 1000 | 0.000076 | ×10.9 |
-| insertion_sort | nearly_sorted | 10000 | 0.001176 | ×15.5 |
-| insertion_sort | random | 100 | 0.000107 | — |
-| insertion_sort | random | 1000 | 0.013508 | ×126.2 |
-| insertion_sort | random | 10000 | 1.494597 | ×110.6 |
-| insertion_sort | reversed | 100 | 0.000196 | — |
-| insertion_sort | reversed | 1000 | 0.025655 | ×130.9 |
-| insertion_sort | reversed | 10000 | 2.805629 | ×109.4 |
-| insertion_sort | sorted | 100 | 0.000008 | — |
-| insertion_sort | sorted | 1000 | 0.000114 | ×14.3 |
-| insertion_sort | sorted | 10000 | 0.001543 | ×13.5 |
-| merge_sort | few_unique | 100 | 0.000059 | — |
-| merge_sort | few_unique | 1000 | 0.000803 | ×13.6 |
-| merge_sort | few_unique | 10000 | 0.013994 | ×17.4 |
-| merge_sort | nearly_sorted | 100 | 0.000049 | — |
-| merge_sort | nearly_sorted | 1000 | 0.000594 | ×12.1 |
-| merge_sort | nearly_sorted | 10000 | 0.007558 | ×12.7 |
-| merge_sort | random | 100 | 0.000084 | — |
-| merge_sort | random | 1000 | 0.001069 | ×12.7 |
-| merge_sort | random | 10000 | 0.017483 | ×16.4 |
-| merge_sort | reversed | 100 | 0.000071 | — |
-| merge_sort | reversed | 1000 | 0.000832 | ×11.7 |
-| merge_sort | reversed | 10000 | 0.008001 | ×9.6 |
-| merge_sort | sorted | 100 | 0.000047 | — |
-| merge_sort | sorted | 1000 | 0.000742 | ×15.8 |
-| merge_sort | sorted | 10000 | 0.010285 | ×13.9 |
+| insertion_sort | nearly_sorted | 1000 | 0.000068 | ×9.7 |
+| insertion_sort | nearly_sorted | 10000 | 0.000832 | ×12.2 |
+| insertion_sort | random | 100 | 0.000099 | — |
+| insertion_sort | random | 1000 | 0.007560 | ×76.4 |
+| insertion_sort | random | 10000 | 0.989911 | ×130.9 |
+| insertion_sort | reversed | 100 | 0.000156 | — |
+| insertion_sort | reversed | 1000 | 0.015270 | ×97.9 |
+| insertion_sort | reversed | 10000 | 1.835558 | ×120.2 |
+| insertion_sort | sorted | 100 | 0.000007 | — |
+| insertion_sort | sorted | 1000 | 0.000066 | ×9.4 |
+| insertion_sort | sorted | 10000 | 0.000799 | ×12.1 |
+| merge_sort | few_unique | 100 | 0.000061 | — |
+| merge_sort | few_unique | 1000 | 0.000861 | ×14.1 |
+| merge_sort | few_unique | 10000 | 0.009568 | ×11.1 |
+| merge_sort | nearly_sorted | 100 | 0.000044 | — |
+| merge_sort | nearly_sorted | 1000 | 0.000536 | ×12.2 |
+| merge_sort | nearly_sorted | 10000 | 0.006583 | ×12.3 |
+| merge_sort | random | 100 | 0.000070 | — |
+| merge_sort | random | 1000 | 0.000820 | ×11.7 |
+| merge_sort | random | 10000 | 0.010679 | ×13.0 |
+| merge_sort | reversed | 100 | 0.000049 | — |
+| merge_sort | reversed | 1000 | 0.000618 | ×12.6 |
+| merge_sort | reversed | 10000 | 0.007070 | ×11.4 |
+| merge_sort | sorted | 100 | 0.000044 | — |
+| merge_sort | sorted | 1000 | 0.000543 | ×12.3 |
+| merge_sort | sorted | 10000 | 0.006528 | ×12.0 |
 
 ## Ожидаемая сложность
 
